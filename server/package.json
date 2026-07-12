@@ -1,0 +1,17 @@
+{
+  "name": "workshop-mvp-server",
+  "version": "1.0.0",
+  "description": "نظام إدارة عملاء وصيانة الموتوسيكلات - Backend API",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
